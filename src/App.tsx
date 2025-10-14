@@ -21,7 +21,7 @@ function App() {
         status: StatusTypes.Planned,
       },
     ]);
-    setNewTask("aaa");
+    setNewTask("aaaddd");
   };
 
   const handleChange = (idToUpdate: number, statusToUpdate: StatusTypes) => {
